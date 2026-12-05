@@ -98,10 +98,10 @@ Ambos se clasifican como **sensores electrónicos sin contacto**, ya que no pose
 
 Para esta guía se toman como referencia las hojas de datos (*datasheets*) oficiales de los dos modelos comerciales estándar: el módulo de medición ultrasónica **HC-SR04** y el sensor óptico reflectivo **TCRT5000** fabricado por Vishay Semiconductors.
 
-![Diagrama HCSR05](/imagen-sensor-ultra.png)
+![Diagrama HCSR05](img/imagen-sensor-ultra.png)
 <p class="pie-imagen">Figura 1. Esquema físico y distribución de pines del HC-SR04.</p>
 
-![Diagrama TCRT5000](/imagen-sensor-optico.png)
+![Diagrama TCRT5000](img/imagen-sensor-optico.png)
 <p class="pie-imagen">Figura 2. Esquema físico y distribución de pines del sensor óptico TCRT5000.</p>
 
 ### Rango
